@@ -31,7 +31,7 @@ El circuito consta de una etapa TIA inversora seguida de dos filtros pasivos en 
 4. **Desacoplo de alimentación (`±15 V`):**
    - Por raíl (`VCC` y `VEE`): `100 nF` C0G (`1206N104J500CT`) + `10 µF / 35 V` tantalio (`KEMET T491D106K035AT`), con impedancia de pista compartida modelada en ADS (`Ltrk = 5 nH`, `Rtrk = 0,05 Ω`).
 5. **Conectores y punto de prueba:**
-   - Entrada y salida (`J_IN`, `J_OUT`): en Altium usan la huella dual `TRIAX_BNC_DUAL` compatible con conector BNC (`cntitle BNC-KWE-6`) / triaxial; en ADS la celda `CON_CNTITLE_BNC_KWE_6` modela continuidad ideal explícita (`ads_rflib:Short`) entre los nodos externos y la placa con blindajes a `GND`.
+   - Entrada y salida (`J_IN`, `J_OUT`): en Altium usan la huella dual `TRIAX_BNC_DUAL` compatible con conector BNC (`cntitle BNC-KWE-6`; para fabricar, `dosinconn DOSIN-801-0078`, LCSC `C709676`, con la misma huella) / triaxial; en ADS la celda `CON_CNTITLE_BNC_KWE_6` modela continuidad ideal explícita (`ads_rflib:Short`) entre los nodos externos y la placa con blindajes a `GND`.
    - En [`altium_tia/TIA_LT1793.SchDoc`](altium_tia/TIA_LT1793.SchDoc) (hoja A3, rev. 2) hay **16 piezas de compra** (11 referencias MPN únicas) más un punto de prueba pasante metalizado `TP1` (`TP_PTH_D1R0_P2R0`, *Standard No BOM*, taladro `1,0 mm`, pad `2,0 mm`) conectado a la red `TIA_OUT`.
 
 ### Ajustes de potenciómetros (`VAR1` en ADS)
